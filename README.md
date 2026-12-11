@@ -1,5 +1,9 @@
 # Appointment Registration & Notification System
 
+> **Live demo: https://appointment-registration-and-notification.onrender.com** (free hosting on Render)
+>
+> **The app sleeps after 15 minutes without visitors.** This is a limit of the free plan. When you open the link, the app starts again by itself. **The first load takes about a minute**, so please wait and refresh if the page is slow. After that it runs normally. See [Live demo](#live-demo) for more notes.
+
 A small clinic queue system with two screens:
 
 - **Doctor desk** (`/doctor/`): register a patient (name + mobile), get an appointment number, see all appointments, call a patient, and mark them completed. Edit and delete are also supported.
