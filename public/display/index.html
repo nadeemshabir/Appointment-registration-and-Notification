@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Display · Now Serving</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ctext y=%27.9em%27 font-size=%2790%27%3E🩺%3C/text%3E%3C/svg%3E">
+    <link rel="stylesheet" href="/shared/base.css">
+    <link rel="stylesheet" href="./display.css">
+
+    <!-- KeshavSoft browser libraries, served from node_modules by the server (see server/app.js) -->
+    <script type="importmap">
+    {
+        "imports": {
+            "dom-primitive-bindings": "/vendor/dom-primitive-bindings/src/v8/index.js",
+            "@keshavsoft/json-to-dom": "/vendor/@keshavsoft/json-to-dom/src/index.js",
+            "@keshavsoft/json-to-tag": "/vendor/@keshavsoft/json-to-tag/src/index.js",
+            "spec-to-dom": "/vendor/spec-to-dom/src/index.js",
+            "json-traversal": "/vendor/json-traversal/src/index.js",
+            "ws-primitive-bindings": "/vendor/ws-primitive-bindings/src/index.js"
+        }
+    }
+    </script>
+    <script type="module" src="./js/index.js"></script>
+</head>
+<body class="display-body">
+    <div id="display-app" class="display">
+        <header class="display-header">
+            <div class="display-title">Now Serving</div>
+            <div class="display-header-right">
+                <span id="connection" class="conn">Connecting…</span>
+                <span id="clock" class="clock"></span>
+            </div>
+        </header>
+
+        <main id="now-serving" class="stage" aria-live="assertive"></main>
+
+        <footer class="display-footer">
+            <div id="queue-info"></div>
+            <button id="sound-toggle" type="button" class="sound-toggle">🔇 Click to turn on sound</button>
+        </footer>
+    </div>
+</body>
+</html>

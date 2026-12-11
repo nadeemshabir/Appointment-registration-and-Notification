@@ -1,0 +1,8 @@
+node_modules/
+
+# Patient data (created from api-spec/input/data/appointments.json on first build)
+generated/data/
+
+*.log
+.env
+.DS_Store

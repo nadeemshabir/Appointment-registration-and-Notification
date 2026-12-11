@@ -1,0 +1,10 @@
+[
+  { "event": "submit", "selector": "#register-form", "action": "onSaveForm" },
+  { "event": "click", "selector": "#cancel-edit", "action": "onCancelEdit" },
+  { "event": "input", "selector": "#register-form input", "action": "onFieldInput" },
+  { "event": "click", "selector": "#call-next", "action": "onCallNext" },
+  { "event": "click", "selector": "[data-action='call']", "action": "onCall" },
+  { "event": "click", "selector": "[data-action='complete']", "action": "onComplete" },
+  { "event": "click", "selector": "[data-action='edit']", "action": "onEdit" },
+  { "event": "click", "selector": "[data-action='delete']", "action": "onDelete" }
+]
